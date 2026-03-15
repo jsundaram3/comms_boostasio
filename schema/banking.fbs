@@ -1,0 +1,26 @@
+namespace banking;
+
+enum RpcMethod : ushort {
+  GetBalance = 1,
+  Transfer = 2
+}
+
+table BalanceRequest {
+  account_id:ulong;
+}
+
+table BalanceResponse {
+  balance:double;
+}
+
+table TransferRequest {
+  from_account:ulong;
+  to_account:ulong;
+  amount:double;
+}
+
+table TransferResponse {
+  success:bool;
+}
+
+root_type BalanceRequest;

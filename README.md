@@ -1,0 +1,1 @@
+D:\BNP_Projects\flatbuffers\build\Release\flatc --cpp -o generated schema/banking.fbs
